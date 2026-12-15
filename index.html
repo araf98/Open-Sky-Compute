@@ -3,8 +3,84 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Open Sky Compute — Air-Cooled Photonic-Quantum Architecture</title>
-  <meta name="description" content="Open Sky Compute develops quiet, air-cooled photonic-quantum compute infrastructure and foundational AI architectures." />
+  <title>Open Sky Compute — Air-Cooled Photonic-Quantum Compute Architecture (BQME)</title>
+  <meta name="description" content="Open Sky Compute develops quiet, air-cooled photonic-quantum compute infrastructure (BQME) engineered to eliminate liquid-chiller overhead while maintaining sub-milliradian thermal stability and hybrid FP64 precision." />
+  <meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1" />
+  <meta name="author" content="Open Sky Compute" />
+  <link rel="canonical" href="https://openskycompute.tech/" />
+
+  <!-- Minimal Inline SVG Favicon -->
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%23090d16'/%3E%3Ccircle cx='16' cy='16' r='6' fill='%2338bdf8'/%3E%3C/svg%3E" />
+
+  <!-- Open Graph / Social Sharing Metadata -->
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="Open Sky Compute" />
+  <meta property="og:title" content="Open Sky Compute — Air-Cooled Photonic-Quantum Infrastructure" />
+  <meta property="og:description" content="Stage 1 verified BQME sub-system physics: CMOS-compatible 0.807 V switching, 96.01% free-space inter-slice optical coupling across 2.50 mm, and 52.00 °C ± 0.03 °C forced-air thermal lock." />
+  <meta property="og:url" content="https://openskycompute.tech/" />
+
+  <!-- Twitter / X Card Metadata -->
+  <meta name="twitter:card" content="summary" />
+  <meta name="twitter:title" content="Open Sky Compute — Air-Cooled Photonic-Quantum Infrastructure" />
+  <meta name="twitter:description" content="Quiet, air-cooled photonic-quantum compute infrastructure and hybrid FP64 precision architectures." />
+
+  <!-- Structured Data for Google Knowledge Graph & AI Grounding -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://openskycompute.tech/#organization",
+        "name": "Open Sky Compute",
+        "url": "https://openskycompute.tech/",
+        "email": "contact@openskycompute.tech",
+        "foundingDate": "2026",
+        "description": "Open Sky Compute develops quiet, air-cooled photonic-quantum compute infrastructure (BQME) and foundational AI architectures designed to eliminate liquid-cooling overhead.",
+        "sameAs": [
+          "https://www.linkedin.com/company/144230870/"
+        ],
+        "contactPoint": {
+          "@type": "ContactPoint",
+          "contactType": "Technical and Partnership Inquiries",
+          "email": "contact@openskycompute.tech",
+          "availableLanguage": ["English"]
+        },
+        "knowsAbout": [
+          "Photonic Computing",
+          "Quantum-Assisted Compute Architecture",
+          "Free-Space Optical Interconnects",
+          "Forced-Air Thermal Stabilization",
+          "Hybrid BF16 and FP64 Error Correction"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://openskycompute.tech/#website",
+        "url": "https://openskycompute.tech/",
+        "name": "Open Sky Compute",
+        "publisher": {
+          "@id": "https://openskycompute.tech/#organization"
+        }
+      },
+      {
+        "@type": "TechArticle",
+        "@id": "https://openskycompute.tech/#stage1-verification",
+        "headline": "BQME Architecture Stage 1 Sub-System Physics Verification",
+        "about": "Air-cooled photonic-quantum compute sub-system verification within a 1,650 W thermal envelope",
+        "author": {
+          "@id": "https://openskycompute.tech/#organization"
+        },
+        "publisher": {
+          "@id": "https://openskycompute.tech/#organization"
+        },
+        "datePublished": "2026-12-15",
+        "dateModified": "2026-12-15"
+      }
+    ]
+  }
+  </script>
+
   <style>
     :root {
       --bg: #090d16;
@@ -106,7 +182,7 @@
     .lead {
       font-size: 1.1rem;
       color: var(--muted);
-      max-width: 640px;
+      max-width: 660px;
       margin-bottom: 36px;
     }
 
@@ -157,6 +233,13 @@
       letter-spacing: 0.1em;
       text-transform: uppercase;
       color: var(--muted);
+      margin-bottom: 12px;
+    }
+
+    .section-intro {
+      font-size: 0.95rem;
+      color: var(--muted);
+      max-width: 680px;
       margin-bottom: 28px;
     }
 
@@ -210,6 +293,26 @@
       color: var(--muted);
     }
 
+    .roadmap {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+      gap: 18px;
+    }
+
+    .stage-badge {
+      display: inline-block;
+      font-size: 0.75rem;
+      font-weight: 600;
+      letter-spacing: 0.06em;
+      text-transform: uppercase;
+      color: var(--accent);
+      margin-bottom: 8px;
+    }
+
+    .stage-badge.muted {
+      color: var(--muted);
+    }
+
     footer {
       padding: 40px 0 56px;
       border-top: 1px solid var(--border);
@@ -235,70 +338,95 @@
 <body>
   <div class="container">
     <header>
-      <a href="/" class="brand">
-        <span class="brand-dot"></span>
+      <a href="https://openskycompute.tech/" class="brand">
+        <span class="brand-dot" aria-hidden="true"></span>
         <span>OPEN SKY COMPUTE</span>
       </a>
-      <nav>
+      <nav aria-label="Primary Navigation">
         <a href="#verification">Verification</a>
-        <a href="#focus">Architecture</a>
+        <a href="#architecture">Architecture</a>
+        <a href="#roadmap">Roadmap</a>
         <a href="mailto:contact@openskycompute.tech">Contact</a>
       </nav>
     </header>
 
     <main>
-      <section class="hero">
+      <section class="hero" aria-labelledby="hero-heading">
         <span class="eyebrow">BQME Architecture · Stage 1 Verified</span>
-        <h1>Quiet, air-cooled photonic-quantum compute infrastructure.</h1>
+        <h1 id="hero-heading">Quiet, air-cooled photonic-quantum compute infrastructure.</h1>
         <p class="lead">
           Open Sky Compute builds high-density optical and quantum-assisted hardware designed to eliminate liquid-chiller overhead while maintaining sub-milliradian thermal stability and hybrid floating-point precision.
         </p>
         <div class="cta-row">
-          <a href="mailto:contact@openskycompute.tech" class="btn btn-primary">contact@openskycompute.tech</a>
-          <a href="https://www.linkedin.com/company/144230870/" target="_blank" rel="noopener" class="btn btn-secondary">Company Updates</a>
+          <a href="mailto:contact@openskycompute.tech?subject=Technical%20Brief%20Request%20-%20Open%20Sky%20Compute" class="btn btn-primary">Request Technical Brief</a>
+          <a href="https://www.linkedin.com/company/144230870/" target="_blank" rel="noopener noreferrer" class="btn btn-secondary">Company Updates</a>
         </div>
       </section>
 
-      <section id="verification" class="section">
-        <div class="section-title">Sub-System Physics Verification (1,650 W Envelope)</div>
-        <div class="grid">
+      <section id="verification" class="section" aria-labelledby="verification-heading">
+        <h2 id="verification-heading" class="section-title">Sub-System Physics Verification (1,650 W Thermal Envelope)</h2>
+        <p class="section-intro">
+          Stage 1 black-box verification establishes deterministic optical coupling, closed-loop forced-air thermal stabilization, and hybrid numerical precision without liquid manifolds.
+        </p>
+        <dl class="grid">
           <div class="card">
-            <div class="metric-label">CMOS-Compatible Switching</div>
-            <div class="metric">0.807 V · 5.86 fJ/px</div>
-            <p class="metric-desc">Half-wave drive voltage at 1550 nm engineered for direct low-energy electronic-photonic integration.</p>
+            <dt class="metric-label">CMOS-Compatible Switching</dt>
+            <dd class="metric">0.807 V · 5.86 fJ/px</dd>
+            <dd class="metric-desc">Half-wave drive voltage at 1550 nm engineered for direct low-energy electronic-photonic integration.</dd>
           </div>
           <div class="card">
-            <div class="metric-label">Free-Space Inter-Slice Coupling</div>
-            <div class="metric">96.01% across 2.50 mm</div>
-            <p class="metric-desc">Collimated beam profile (w₀ = 55 μm) spanning an open forced-air cooling gap without liquid manifolds.</p>
+            <dt class="metric-label">Free-Space Inter-Slice Coupling</dt>
+            <dd class="metric">96.01% across 2.50 mm</dd>
+            <dd class="metric-desc">Collimated beam profile (w₀ = 55 μm) spanning an open forced-air cooling gap without liquid chillers.</dd>
           </div>
           <div class="card">
-            <div class="metric-label">Forced-Air Thermal Lock</div>
-            <div class="metric">52.00 °C ± 0.03 °C</div>
-            <p class="metric-desc">PID-stabilized under a 1,650 W thermal envelope at 240 CFM airflow with 0.58 mrad pointing jitter.</p>
+            <dt class="metric-label">Forced-Air Thermal Lock</dt>
+            <dd class="metric">52.00 °C ± 0.03 °C</dd>
+            <dd class="metric-desc">PID-stabilized under a 1,650 W thermal envelope at 240 CFM airflow with 0.58 mrad pointing jitter.</dd>
           </div>
           <div class="card">
-            <div class="metric-label">Quantum Shot-Noise Precision</div>
-            <div class="metric">8.24 ENOB (8 pulses)</div>
-            <p class="metric-desc">Verified hybrid BF16 + FP64 master precision, alongside 8.02 ENOB in 100% pure FP64 mode at 160 pulses.</p>
+            <dt class="metric-label">Quantum Shot-Noise Precision</dt>
+            <dd class="metric">8.24 ENOB (8 pulses)</dd>
+            <dd class="metric-desc">Verified hybrid BF16 + FP64 master precision, alongside 8.02 ENOB in 100% pure FP64 mode at 160 pulses.</dd>
           </div>
-        </div>
+        </dl>
       </section>
 
-      <section id="focus" class="section">
-        <div class="section-title">Core Focus</div>
+      <section id="architecture" class="section" aria-labelledby="architecture-heading">
+        <h2 id="architecture-heading" class="section-title">Core Architectural Pillars</h2>
         <div class="pillars">
-          <div class="pillar">
+          <article class="pillar">
             <h3>Air-Cooled Optical Interconnects</h3>
             <p>Replacing complex liquid-cooled cold plates with deterministic free-space optical spacing and closed-loop PID thermal stabilization.</p>
-          </div>
-          <div class="pillar">
+          </article>
+          <article class="pillar">
             <h3>Hybrid Photonic-Quantum Compute</h3>
             <p>Pairing low-pulse optical matrix execution with deterministic FP64 error correction for scientific and foundational AI workloads.</p>
-          </div>
-          <div class="pillar">
-            <h3>AI-Driven Material & System Design</h3>
+          </article>
+          <article class="pillar">
+            <h3>AI-Driven Material &amp; System Design</h3>
             <p>Leveraging graph neural networks and multi-physics simulation to accelerate synthesizable hardware and device validation.</p>
+          </article>
+        </div>
+      </section>
+
+      <section id="roadmap" class="section" aria-labelledby="roadmap-heading">
+        <h2 id="roadmap-heading" class="section-title">Development Milestones</h2>
+        <div class="roadmap">
+          <div class="card">
+            <div class="stage-badge">Stage 1 · Verified</div>
+            <h3>Sub-System Physics &amp; Thermal Lock</h3>
+            <p class="metric-desc">Validated CMOS drive voltage, free-space inter-slice optical coupling, PID forced-air thermal stability, and hybrid ENOB precision.</p>
+          </div>
+          <div class="card">
+            <div class="stage-badge muted">Stage 2 · In Progress</div>
+            <h3>Multi-Slice Benchtop Integration</h3>
+            <p class="metric-desc">Integrating multi-plane optical routing with closed-loop electronic control and non-recurring engineering (NRE) partner benchmarks.</p>
+          </div>
+          <div class="card">
+            <div class="stage-badge muted">Stage 3 · Planned</div>
+            <h3>Pilot Compute Deployment</h3>
+            <p class="metric-desc">Air-cooled rack-compatible compute nodes delivering deterministic hybrid workloads without facility liquid infrastructure.</p>
           </div>
         </div>
       </section>
@@ -307,7 +435,8 @@
     <footer>
       <div>© 2026 Open Sky Compute. All rights reserved.</div>
       <div>
-        Inquiries: <a href="mailto:contact@openskycompute.tech">contact@openskycompute.tech</a>
+        Inquiries: <a href="mailto:contact@openskycompute.tech">contact@openskycompute.tech</a> ·
+        <a href="https://www.linkedin.com/company/144230870/" target="_blank" rel="noopener noreferrer">LinkedIn</a>
       </div>
     </footer>
   </div>
