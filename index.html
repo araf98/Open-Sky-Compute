@@ -1,0 +1,316 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Open Sky Compute — Air-Cooled Photonic-Quantum Architecture</title>
+  <meta name="description" content="Open Sky Compute develops quiet, air-cooled photonic-quantum compute infrastructure and foundational AI architectures." />
+  <style>
+    :root {
+      --bg: #090d16;
+      --surface: #111827;
+      --border: #1e293b;
+      --text: #f1f5f9;
+      --muted: #94a3b8;
+      --accent: #38bdf8;
+      --accent-dim: rgba(56, 189, 248, 0.12);
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      background-color: var(--bg);
+      color: var(--text);
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Inter, Helvetica, Arial, sans-serif;
+      line-height: 1.65;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    .container {
+      max-width: 880px;
+      margin: 0 auto;
+      padding: 0 24px;
+    }
+
+    header {
+      padding: 36px 0;
+      border-bottom: 1px solid var(--border);
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 16px;
+    }
+
+    .brand {
+      font-size: 1.05rem;
+      font-weight: 600;
+      letter-spacing: 0.04em;
+      color: var(--text);
+      text-decoration: none;
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+
+    .brand-dot {
+      width: 8px;
+      height: 8px;
+      border-radius: 50%;
+      background: var(--accent);
+      box-shadow: 0 0 12px var(--accent);
+    }
+
+    nav a {
+      color: var(--muted);
+      text-decoration: none;
+      font-size: 0.9rem;
+      margin-left: 24px;
+      transition: color 0.2s ease;
+    }
+
+    nav a:hover {
+      color: var(--text);
+    }
+
+    .hero {
+      padding: 88px 0 64px;
+    }
+
+    .eyebrow {
+      display: inline-block;
+      font-size: 0.78rem;
+      font-weight: 600;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+      color: var(--accent);
+      background: var(--accent-dim);
+      padding: 5px 12px;
+      border-radius: 4px;
+      margin-bottom: 22px;
+    }
+
+    h1 {
+      font-size: clamp(2rem, 4.5vw, 3rem);
+      font-weight: 600;
+      line-height: 1.18;
+      letter-spacing: -0.02em;
+      margin-bottom: 22px;
+      max-width: 720px;
+    }
+
+    .lead {
+      font-size: 1.1rem;
+      color: var(--muted);
+      max-width: 640px;
+      margin-bottom: 36px;
+    }
+
+    .cta-row {
+      display: flex;
+      gap: 14px;
+      flex-wrap: wrap;
+    }
+
+    .btn {
+      display: inline-block;
+      padding: 11px 22px;
+      border-radius: 6px;
+      font-size: 0.92rem;
+      font-weight: 500;
+      text-decoration: none;
+      transition: all 0.2s ease;
+    }
+
+    .btn-primary {
+      background: var(--accent);
+      color: #06101d;
+      font-weight: 600;
+    }
+
+    .btn-primary:hover {
+      background: #7dd3fc;
+    }
+
+    .btn-secondary {
+      border: 1px solid var(--border);
+      color: var(--text);
+      background: transparent;
+    }
+
+    .btn-secondary:hover {
+      border-color: var(--muted);
+    }
+
+    .section {
+      padding: 56px 0;
+      border-top: 1px solid var(--border);
+    }
+
+    .section-title {
+      font-size: 0.82rem;
+      font-weight: 600;
+      letter-spacing: 0.1em;
+      text-transform: uppercase;
+      color: var(--muted);
+      margin-bottom: 28px;
+    }
+
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+      gap: 18px;
+    }
+
+    .card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      padding: 24px;
+    }
+
+    .metric {
+      font-size: 1.45rem;
+      font-weight: 600;
+      color: var(--text);
+      margin-bottom: 6px;
+      font-variant-numeric: tabular-nums;
+    }
+
+    .metric-label {
+      font-size: 0.88rem;
+      font-weight: 600;
+      color: var(--accent);
+      margin-bottom: 8px;
+    }
+
+    .metric-desc {
+      font-size: 0.88rem;
+      color: var(--muted);
+    }
+
+    .pillars {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+      gap: 24px;
+    }
+
+    .pillar h3 {
+      font-size: 1.02rem;
+      font-weight: 600;
+      margin-bottom: 8px;
+    }
+
+    .pillar p {
+      font-size: 0.92rem;
+      color: var(--muted);
+    }
+
+    footer {
+      padding: 40px 0 56px;
+      border-top: 1px solid var(--border);
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 16px;
+      font-size: 0.86rem;
+      color: var(--muted);
+    }
+
+    footer a {
+      color: var(--text);
+      text-decoration: none;
+    }
+
+    footer a:hover {
+      color: var(--accent);
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <a href="/" class="brand">
+        <span class="brand-dot"></span>
+        <span>OPEN SKY COMPUTE</span>
+      </a>
+      <nav>
+        <a href="#verification">Verification</a>
+        <a href="#focus">Architecture</a>
+        <a href="mailto:araf@openskycompute.tech">Contact</a>
+      </nav>
+    </header>
+
+    <main>
+      <section class="hero">
+        <span class="eyebrow">BQME Architecture · Stage 1 Verified</span>
+        <h1>Quiet, air-cooled photonic-quantum compute infrastructure.</h1>
+        <p class="lead">
+          Open Sky Compute builds high-density optical and quantum-assisted hardware designed to eliminate liquid-chiller overhead while maintaining sub-milliradian thermal stability and hybrid floating-point precision.
+        </p>
+        <div class="cta-row">
+          <a href="mailto:araf@openskycompute.tech" class="btn btn-primary">araf@openskycompute.tech</a>
+          <a href="https://www.linkedin.com" target="_blank" rel="noopener" class="btn btn-secondary">Company Updates</a>
+        </div>
+      </section>
+
+      <section id="verification" class="section">
+        <div class="section-title">Sub-System Physics Verification (1,650 W Envelope)</div>
+        <div class="grid">
+          <div class="card">
+            <div class="metric-label">CMOS-Compatible Switching</div>
+            <div class="metric">0.807 V · 5.86 fJ/px</div>
+            <p class="metric-desc">Half-wave drive voltage at 1550 nm engineered for direct low-energy electronic-photonic integration.</p>
+          </div>
+          <div class="card">
+            <div class="metric-label">Free-Space Inter-Slice Coupling</div>
+            <div class="metric">96.01% across 2.50 mm</div>
+            <p class="metric-desc">Collimated beam profile (w₀ = 55 μm) spanning an open forced-air cooling gap without liquid manifolds.</p>
+          </div>
+          <div class="card">
+            <div class="metric-label">Forced-Air Thermal Lock</div>
+            <div class="metric">52.00 °C ± 0.03 °C</div>
+            <p class="metric-desc">PID-stabilized under a 1,650 W thermal envelope at 240 CFM airflow with 0.58 mrad pointing jitter.</p>
+          </div>
+          <div class="card">
+            <div class="metric-label">Quantum Shot-Noise Precision</div>
+            <div class="metric">8.24 ENOB (8 pulses)</div>
+            <p class="metric-desc">Verified hybrid BF16 + FP64 master precision, alongside 8.02 ENOB in 100% pure FP64 mode at 160 pulses.</p>
+          </div>
+        </div>
+      </section>
+
+      <section id="focus" class="section">
+        <div class="section-title">Core Focus</div>
+        <div class="pillars">
+          <div class="pillar">
+            <h3>Air-Cooled Optical Interconnects</h3>
+            <p>Replacing complex liquid-cooled cold plates with deterministic free-space optical spacing and closed-loop PID thermal stabilization.</p>
+          </div>
+          <div class="pillar">
+            <h3>Hybrid Photonic-Quantum Compute</h3>
+            <p>Pairing low-pulse optical matrix execution with deterministic FP64 error correction for scientific and foundational AI workloads.</p>
+          </div>
+          <div class="pillar">
+            <h3>AI-Driven Material & System Design</h3>
+            <p>Leveraging graph neural networks and multi-physics simulation to accelerate synthesizable hardware and device validation.</p>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer>
+      <div>© 2026 Open Sky Compute. All rights reserved.</div>
+      <div>
+        Direct: <a href="mailto:araf@openskycompute.tech">araf@openskycompute.tech</a> ·
+        General: <a href="mailto:contact@openskycompute.tech">contact@openskycompute.tech</a>
+      </div>
+    </footer>
+  </div>
+</body>
+</html>
