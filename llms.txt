@@ -1,0 +1,13 @@
+# Open Sky Compute
+
+> Open Sky Compute develops quiet, air-cooled photonic-quantum compute infrastructure (BQME) designed to eliminate liquid-chiller overhead while maintaining sub-milliradian thermal stability and hybrid floating-point precision.
+
+- Website: https://openskycompute.tech/
+- LinkedIn: https://www.linkedin.com/company/144230870/
+- Inquiries: contact@openskycompute.tech
+
+## Stage 1 Sub-System Physics Verification (1,650 W Thermal Envelope)
+- CMOS-Compatible Switching: 0.807 V half-wave drive voltage, 5.86 fJ/px at 1550 nm.
+- Free-Space Inter-Slice Coupling: 96.01% coupling across a 2.50 mm open forced-air gap (w0 = 55 um).
+- Forced-Air Thermal Lock: 52.00 C +/- 0.03 C PID-stabilized at 240 CFM airflow with 0.58 mrad pointing jitter.
+- Quantum Shot-Noise Precision: 8.24 ENOB at 8 pulses (hybrid BF16 + FP64 master precision) and 8.02 ENOB at 160 pulses (100% pure FP64 mode).
