@@ -9,8 +9,9 @@
   <meta name="author" content="Open Sky Compute" />
   <link rel="canonical" href="https://openskycompute.tech/" />
 
-  <!-- Minimal Inline SVG Favicon -->
-  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%23090d16'/%3E%3Ccircle cx='16' cy='16' r='6' fill='%2338bdf8'/%3E%3C/svg%3E" />
+  <!-- Single Logo Favicon -->
+  <link rel="icon" type="image/png" href="logo.png" />
+  <link rel="apple-touch-icon" href="logo.png" />
 
   <!-- Open Graph / Social Sharing Metadata -->
   <meta property="og:type" content="website" />
@@ -18,11 +19,13 @@
   <meta property="og:title" content="Open Sky Compute — Air-Cooled Photonic-Quantum Infrastructure" />
   <meta property="og:description" content="Stage 1 verified BQME sub-system physics: CMOS-compatible 0.807 V switching, 96.01% free-space inter-slice optical coupling across 2.50 mm, and 52.00 °C ± 0.03 °C forced-air thermal lock." />
   <meta property="og:url" content="https://openskycompute.tech/" />
+  <meta property="og:image" content="https://openskycompute.tech/logo.png" />
 
   <!-- Twitter / X Card Metadata -->
   <meta name="twitter:card" content="summary" />
   <meta name="twitter:title" content="Open Sky Compute — Air-Cooled Photonic-Quantum Infrastructure" />
   <meta name="twitter:description" content="Quiet, air-cooled photonic-quantum compute infrastructure and hybrid FP64 precision architectures." />
+  <meta name="twitter:image" content="https://openskycompute.tech/logo.png" />
 
   <!-- Structured Data for Google Knowledge Graph & AI Grounding -->
   <script type="application/ld+json">
@@ -34,6 +37,7 @@
         "@id": "https://openskycompute.tech/#organization",
         "name": "Open Sky Compute",
         "url": "https://openskycompute.tech/",
+        "logo": "https://openskycompute.tech/logo.png",
         "email": "contact@openskycompute.tech",
         "foundingDate": "2026",
         "description": "Open Sky Compute develops quiet, air-cooled photonic-quantum compute infrastructure (BQME) and foundational AI architectures designed to eliminate liquid-cooling overhead.",
@@ -113,7 +117,7 @@
     }
 
     header {
-      padding: 36px 0;
+      padding: 28px 0;
       border-bottom: 1px solid var(--border);
       display: flex;
       justify-content: space-between;
@@ -130,15 +134,23 @@
       text-decoration: none;
       display: flex;
       align-items: center;
-      gap: 10px;
+      gap: 12px;
     }
 
-    .brand-dot {
-      width: 8px;
-      height: 8px;
-      border-radius: 50%;
-      background: var(--accent);
-      box-shadow: 0 0 12px var(--accent);
+    .brand-logo-wrap {
+      background: #ffffff;
+      padding: 4px 8px;
+      border-radius: 6px;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      box-shadow: 0 0 14px rgba(56, 189, 248, 0.18);
+    }
+
+    .brand-logo-wrap img {
+      height: 28px;
+      width: auto;
+      display: block;
     }
 
     nav a {
@@ -154,7 +166,37 @@
     }
 
     .hero {
-      padding: 88px 0 64px;
+      padding: 76px 0 64px;
+      display: grid;
+      grid-template-columns: 1fr auto;
+      align-items: center;
+      gap: 40px;
+    }
+
+    @media (max-width: 740px) {
+      .hero {
+        grid-template-columns: 1fr;
+        padding: 56px 0 48px;
+      }
+      .hero-logo-card {
+        order: -1;
+        max-width: 220px;
+      }
+    }
+
+    .hero-logo-card {
+      background: #ffffff;
+      border: 1px solid rgba(56, 189, 248, 0.35);
+      border-radius: 14px;
+      padding: 20px 24px;
+      box-shadow: 0 12px 36px rgba(0, 0, 0, 0.45), 0 0 28px rgba(56, 189, 248, 0.12);
+      max-width: 250px;
+    }
+
+    .hero-logo-card img {
+      width: 100%;
+      height: auto;
+      display: block;
     }
 
     .eyebrow {
@@ -176,14 +218,14 @@
       line-height: 1.18;
       letter-spacing: -0.02em;
       margin-bottom: 22px;
-      max-width: 720px;
+      max-width: 600px;
     }
 
     .lead {
-      font-size: 1.1rem;
+      font-size: 1.08rem;
       color: var(--muted);
-      max-width: 660px;
-      margin-bottom: 36px;
+      max-width: 580px;
+      margin-bottom: 34px;
     }
 
     .cta-row {
@@ -339,7 +381,9 @@
   <div class="container">
     <header>
       <a href="https://openskycompute.tech/" class="brand">
-        <span class="brand-dot" aria-hidden="true"></span>
+        <span class="brand-logo-wrap">
+          <img src="logo.png" alt="Open Sky Compute Logo" />
+        </span>
         <span>OPEN SKY COMPUTE</span>
       </a>
       <nav aria-label="Primary Navigation">
@@ -352,14 +396,20 @@
 
     <main>
       <section class="hero" aria-labelledby="hero-heading">
-        <span class="eyebrow">BQME Architecture · Stage 1 Verified</span>
-        <h1 id="hero-heading">Quiet, air-cooled photonic-quantum compute infrastructure.</h1>
-        <p class="lead">
-          Open Sky Compute builds high-density optical and quantum-assisted hardware designed to eliminate liquid-chiller overhead while maintaining sub-milliradian thermal stability and hybrid floating-point precision.
-        </p>
-        <div class="cta-row">
-          <a href="mailto:contact@openskycompute.tech?subject=Technical%20Brief%20Request%20-%20Open%20Sky%20Compute" class="btn btn-primary">Request Technical Brief</a>
-          <a href="https://www.linkedin.com/company/144230870/" target="_blank" rel="noopener noreferrer" class="btn btn-secondary">Company Updates</a>
+        <div>
+          <span class="eyebrow">BQME Architecture · Stage 1 Verified</span>
+          <h1 id="hero-heading">Quiet, air-cooled photonic-quantum compute infrastructure.</h1>
+          <p class="lead">
+            Open Sky Compute builds high-density optical and quantum-assisted hardware designed to eliminate liquid-chiller overhead while maintaining sub-milliradian thermal stability and hybrid floating-point precision.
+          </p>
+          <div class="cta-row">
+            <a href="mailto:contact@openskycompute.tech?subject=Technical%20Brief%20Request%20-%20Open%20Sky%20Compute" class="btn btn-primary">Request Technical Brief</a>
+            <a href="https://www.linkedin.com/company/144230870/" target="_blank" rel="noopener noreferrer" class="btn btn-secondary">Company Updates</a>
+          </div>
+        </div>
+
+        <div class="hero-logo-card">
+          <img src="logo.png" alt="Open Sky Compute" />
         </div>
       </section>
 
